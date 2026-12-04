@@ -5,11 +5,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 
 ## [Unreleased]
 
-## [1.0.1] - 2026-12-04
-
 ### Added
 
 - Blog essay: Talking to AI on the Commute, and How to Steer It
+
+## [1.0.1] - 2026-11-16
+
+### Changed
+
+- Gitignore `*:Zone.Identifier` files left by Windows copies.
 
 ## [1.0.0] — 2026-09-03
 
