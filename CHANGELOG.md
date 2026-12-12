@@ -5,6 +5,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-12
+
+### Changed
+
+- `files/liu_cv.pdf`: rebuilt from liu_cv.tex (Former Academic Director, MSBA; PhD Coordinator 2014-2018 and 2026-present).
+
 ## [1.0.1] - 2026-11-16
 
 ### Changed
